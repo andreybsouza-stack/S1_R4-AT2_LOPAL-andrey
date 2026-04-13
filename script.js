@@ -1,10 +1,17 @@
-let num
-num = Number(prompt("Digite um numero"))
-let resul = num % 2
+let compra;
+compra = Number(prompt("Coloque o valor de sua compra"))
 
-if (isNaN(num)) { alert("Você não digitou um numero") }
-else
-    if (resul == 0) { alert("Seu numero é par") }
+if (isNaN(compra)) { 
+    alert("Você não digitou um numero") 
+}
 else {
-    alert("Esse numero é impar")
+    let resul = compra * 0.02 
+    let total = compra - resul
+
+    if (compra >= 150) {
+        alert(`Você reseberá um desconto de 2%, totalizando ${total}`)
+    }
+    else {
+        alert(`Você receberá um cashback de 2% na proxima compra, ou seja de ${resul}`)
+    }
 }

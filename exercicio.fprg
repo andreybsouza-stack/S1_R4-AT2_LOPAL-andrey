@@ -1,25 +1,27 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="atv 1"/>
+        <attribute name="name" value="exercicio"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 08:25:38 "/>
-        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODQ3OzIwMjYtMDQtMTM7IjA4OjE2OjI2ICI7MjQyMA=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODQ3OzIwMjYtMDQtMTM7IjA4OjI1OjM4ICI7MjsyNTMy"/>
+        <attribute name="saved" value="2026-04-13 09:58:52 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODQ3OzIwMjYtMDQtMTM7IjA5OjI0OjEwICI7MjQxMw=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODQ3OzIwMjYtMDQtMTM7IjA5OjU4OjUyICI7MjsyNTM1"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="n" type="Integer" array="False" size=""/>
-            <output expression="&quot;Escreva um numero&quot;" newline="True"/>
-            <input variable="n"/>
-            <if expression="n%2=0">
+            <declare name="compra, desconto, cashback, total" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qual foi o valor de sua compra?&quot;" newline="True"/>
+            <input variable="compra"/>
+            <assign variable="desconto" expression="compra *0.02"/>
+            <if expression="compra &gt;= 150">
                 <then>
-                    <output expression="&quot;Seu numero &#233; par&quot;" newline="True"/>
+                    <assign variable="total" expression="compra - desconto"/>
+                    <output expression="&quot;O desconto foi de &quot; &amp; desconto &amp; &quot; reais, portanto o valor final foi de &quot; &amp; total &amp; &quot; reais.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;Seu numero &#233; impar&quot;" newline="True"/>
+                    <output expression="&quot;O cashback foi de &quot; &amp; desconto &amp; &quot; reais, portanto o valor total foi de &quot; &amp; compra &amp; &quot; reais.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
